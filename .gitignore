@@ -6,3 +6,9 @@ test-results/
 playwright-report/
 *.log
 .DS_Store
+
+# Local agent instruction files are kept out of the public repository.
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+QWEN.md
